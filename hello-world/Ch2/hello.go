@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-func Hello() {
+func Hello() string {
 	return "Hello, World!"
 }
 
