@@ -14,7 +14,7 @@ func TestPerimeter(t *testing.T) {
 	}
 }
 
-func TestArea(t *testing.T) {
+func TestArea(t *testing.T) { 
 	areaTests := []struct {
 		shape Shape
 		want float64
