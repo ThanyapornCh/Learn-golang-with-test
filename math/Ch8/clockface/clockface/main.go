@@ -4,7 +4,7 @@ import (
 	"os"
 	"time"
 
-	"go-with-test/math/Ch7/clockface"
+	"go-with-test/math/Ch8/clockface"
 )
 
 func main() {
